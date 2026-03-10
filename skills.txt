@@ -1,0 +1,12 @@
+python
+java
+machine learning
+data science
+sql
+tensorflow
+pandas
+numpy
+react
+nodejs
+aws
+docker
